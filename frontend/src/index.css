@@ -1,0 +1,4 @@
+/* Tailwind preserved but unused in app pages — required by template */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
